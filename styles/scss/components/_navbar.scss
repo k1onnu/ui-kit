@@ -1,0 +1,105 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.navbar {
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-sticky);
+    
+    &--transparent {
+        background: transparent;
+        box-shadow: none;
+    }
+    
+    &--fixed {
+        position: fixed;
+        width: 100%;
+        top: 0;
+    }
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 64px;
+    
+    @media (max-width: $breakpoint-tablet) {
+        min-height: 56px;
+    }
+}
+
+.navbar__logo {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--primary);
+    
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.navbar__burger {
+    display: none;
+    @include reset-button;
+    font-size: 1.75rem;
+    padding: var(--spacing-xs);
+    line-height: 1;
+    
+    @media (max-width: $breakpoint-tablet) {
+        display: block;
+    }
+}
+
+.navbar__menu {
+    display: flex;
+    gap: var(--spacing-lg);
+    align-items: center;
+    
+    @media (max-width: $breakpoint-tablet) {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--white);
+        padding: var(--spacing-md);
+        gap: var(--spacing-md);
+        box-shadow: var(--shadow-md);
+        border-top: 1px solid var(--gray-200);
+        
+        &--open {
+            display: flex;
+        }
+    }
+}
+
+.navbar__link {
+    color: var(--gray-700);
+    transition: color var(--transition-fast);
+    padding: var(--spacing-xs) 0;
+    position: relative;
+    
+    &:hover {
+        color: var(--primary);
+    }
+    
+    &--active {
+        color: var(--primary);
+        font-weight: var(--font-weight-medium);
+        
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--primary);
+            border-radius: var(--radius-full);
+        }
+    }
+}

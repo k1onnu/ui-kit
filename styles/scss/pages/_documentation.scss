@@ -1,0 +1,108 @@
+.docs-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+    color: var(--white);
+    padding: var(--spacing-3xl) 0;
+    margin-bottom: var(--spacing-3xl);
+    border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+    
+    h1 {
+        font-size: var(--font-size-3xl);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    p {
+        opacity: 0.9;
+        font-size: var(--font-size-lg);
+    }
+}
+
+.docs-section {
+    margin-bottom: var(--spacing-3xl);
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    
+    h2 {
+        padding: var(--spacing-lg);
+        margin: 0;
+        background: var(--gray-100);
+        border-bottom: 2px solid var(--gray-200);
+        font-size: var(--font-size-xl);
+    }
+}
+
+.docs-section__content {
+    padding: var(--spacing-lg);
+}
+
+.docs-subtitle {
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-semibold);
+    color: var(--gray-700);
+    margin-bottom: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+    
+    &:first-of-type {
+        margin-top: 0;
+    }
+}
+
+.docs-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+    align-items: center;
+    padding: var(--spacing-md);
+    background: var(--gray-100);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.docs-code {
+    background: var(--gray-900);
+    color: var(--gray-300);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    overflow-x: auto;
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-sm);
+    margin-top: var(--spacing-md);
+    
+    code {
+        font-family: inherit;
+    }
+}
+
+.docs-color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+}
+
+.docs-color {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    
+    &__sample {
+        height: 80px;
+    }
+    
+    &__info {
+        padding: var(--spacing-sm);
+        
+        &-name {
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-sm);
+        }
+        
+        &-value {
+            font-size: var(--font-size-xs);
+            color: var(--gray-500);
+            font-family: var(--font-family-mono);
+        }
+    }
+}

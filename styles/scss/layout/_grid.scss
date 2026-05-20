@@ -1,0 +1,49 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.grid {
+    display: grid;
+    gap: var(--spacing-lg);
+    
+    &--auto {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+    
+    &--3cols {
+        grid-template-columns: repeat(3, 1fr);
+        
+        @media (max-width: $breakpoint-tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        @media (max-width: $breakpoint-mobile) {
+            grid-template-columns: 1fr;
+        }
+    }
+    
+    &--4cols {
+        grid-template-columns: repeat(4, 1fr);
+        
+        @media (max-width: $breakpoint-desktop) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        
+        @media (max-width: $breakpoint-tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        @media (max-width: $breakpoint-mobile) {
+            grid-template-columns: 1fr;
+        }
+    }
+    
+    &--masonry {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        grid-auto-rows: minmax(100px, auto);
+    }
+}
+
+.gap-sm { gap: var(--spacing-sm); }
+.gap-md { gap: var(--spacing-md); }
+.gap-lg { gap: var(--spacing-lg); }
+.gap-xl { gap: var(--spacing-xl); }

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit — Документация компонентов</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+    <div class="container navbar__container">
+        <a href="#" class="navbar__logo">UI Kit</a>
+        <button class="navbar__burger" id="burgerBtn" aria-label="Меню">☰</button>
+        <ul class="navbar__menu" id="menuList">
+            <li><a href="#buttons" class="navbar__link">Кнопки</a></li>
+            <li><a href="#inputs" class="navbar__link">Поля</a></li>
+            <li><a href="#cards" class="navbar__link">Карточки</a></li>
+            <li><a href="#forms" class="navbar__link">Формы</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="docs-header">
+    <div class="container">
+        <h1>UI Kit документация</h1>
+        <p>Адаптивная система компонентов по БЭМ с SCSS архитектурой</p>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        
+        <!-- buttons -->
+        <section id="buttons" class="docs-section">
+            <h2>Кнопки (Button)</h2>
+            <div class="docs-section__content">
+                <div class="docs-subtitle">Варианты</div>
+                <div class="docs-preview">
+                    <button class="button button--primary button--medium">Primary</button>
+                    <button class="button button--secondary button--medium">Secondary</button>
+                    <button class="button button--outline button--medium">Outline</button>
+                    <button class="button button--danger button--medium">Danger</button>
+                    <button class="button button--disabled button--medium">Disabled</button>
+                </div>
+                
+                <div class="docs-subtitle">Размеры</div>
+                <div class="docs-preview">
+                    <button class="button button--primary button--small">Small</button>
+                    <button class="button button--primary button--medium">Medium</button>
+                    <button class="button button--primary button--large">Large</button>
+                </div>
+                
+                <div class="docs-subtitle">Full width</div>
+                <div class="docs-preview">
+                    <button class="button button--primary button--full-width">Полная ширина</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- input section -->
+        <section id="inputs" class="docs-section">
+            <h2>Поля ввода (Input)</h2>
+            <div class="docs-section__content">
+                <div class="docs-subtitle">Обычное поле</div>
+                <div class="docs-preview">
+                    <input type="text" class="input" placeholder="Обычное поле">
+                </div>
+                
+                <div class="docs-subtitle">Поле с ошибкой</div>
+                <div class="docs-preview">
+                    <div class="input-wrapper">
+                        <input type="email" class="input input--error" value="неверный-email">
+                        <span class="input__error-message">Введите корректный email</span>
+                    </div>
+                </div>
+                
+                <div class="docs-subtitle">Поле с иконкой поиска</div>
+                <div class="docs-preview">
+                    <div class="input-icon-wrapper">
+                        <span class="input-icon-wrapper__icon">🔍</span>
+                        <input type="text" class="input input--with-icon-left" placeholder="Поиск...">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- cards -->
+        <section id="cards" class="docs-section">
+            <h2>Карточки (Card)</h2>
+            <div class="docs-section__content">
+                <div class="grid grid--3cols">
+                    <div class="card card--small">
+                        <img src="https://picsum.photos/400/250?random=1" alt="Demo" class="card__image">
+                        <div class="card__content">
+                            <h3 class="card__title">Маленькая карточка</h3>
+                            <p class="card__text">Краткое описание контента маленькой карточки.</p>
+                        </div>
+                    </div>
+                    <div class="card card--medium">
+                        <img src="https://picsum.photos/400/250?random=2" alt="Demo" class="card__image">
+                        <div class="card__content">
+                            <h3 class="card__title">Средняя карточка</h3>
+                            <p class="card__text">Более подробное описание контента для средней карточки.</p>
+                        </div>
+                    </div>
+                    <div class="card card--no-image card--medium">
+                        <div class="card__content">
+                            <h3 class="card__title">Без изображения</h3>
+                            <p class="card__text">Карточка без изображения, только контент.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- forms -->
+        <section id="forms" class="docs-section">
+            <h2>Чекбоксы и Радиокнопки</h2>
+            <div class="docs-section__content">
+                <div class="docs-subtitle">Чекбоксы</div>
+                <div class="docs-preview">
+                    <label class="checkbox">
+                        <input type="checkbox" class="checkbox__input" checked>
+                        <span class="checkbox__label">Принять условия</span>
+                    </label>
+                    <label class="checkbox checkbox--disabled">
+                        <input type="checkbox" class="checkbox__input" disabled>
+                        <span class="checkbox__label">Отключен</span>
+                    </label>
+                </div>
+                
+                <div class="docs-subtitle">Радиокнопки</div>
+                <div class="docs-preview">
+                    <label class="radio">
+                        <input type="radio" name="options" class="radio__input" checked>
+                        <span class="radio__label">Вариант 1</span>
+                    </label>
+                    <label class="radio">
+                        <input type="radio" name="options" class="radio__input">
+                        <span class="radio__label">Вариант 2</span>
+                    </label>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

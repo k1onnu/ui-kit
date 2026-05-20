@@ -1,0 +1,33 @@
+# Зависимости
+node_modules/
+package-lock.json
+package.json
+
+styles/main.css
+styles/main.css.map
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+*.log
+*.tmp
+*.temp
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+
+# Sass кэш
+.sass-cache/
+
+# Результаты сборки
+dist/
+build/
+
+# Файлы окружения
+.env
+.env.local
